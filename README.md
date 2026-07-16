@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lucas Wallace | Portfólio
 
-## Getting Started
+Portfólio profissional desenvolvido para apresentar minha experiência, competências e trajetória como Desenvolvedor Front-end, com foco em **React, Next.js e TypeScript**.
 
-First, run the development server:
+[Acessar portfólio](https://SEU-LINK-DA-VERCEL.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lucaswallacesilva)
+
+## Sobre o projeto
+
+O projeto reúne informações sobre minha atuação profissional, principais tecnologias e formas de contato em uma experiência moderna, responsiva e acessível.
+
+Entre os principais objetivos estão:
+
+- apresentar minha experiência de forma clara e objetiva;
+- demonstrar conhecimentos em desenvolvimento Front-end;
+- oferecer uma navegação fluida em diferentes dispositivos;
+- facilitar o contato com recrutadores, empresas e outros profissionais.
+
+## Tecnologias
+
+- React 19
+- Next.js 16
+- TypeScript
+- Tailwind CSS 4
+- HTML5 e CSS3
+- ESLint
+
+## Funcionalidades
+
+- apresentação profissional;
+- resumo da experiência;
+- lista de competências e ferramentas;
+- links para LinkedIn e contato por e-mail;
+- layout responsivo para desktop e dispositivos móveis;
+- animações com suporte à preferência de movimento reduzido;
+- metadados básicos para mecanismos de busca.
+
+## Como executar
+
+### Pré-requisitos
+
+- Node.js 20 ou superior
+- npm
+
+### Instalação
+
+```bash
+git clone https://github.com/lukswall/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
+
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
+
+## Comandos
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm run start
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estrutura principal
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+app/
+├── globals.css   # Estilos globais e responsividade
+├── layout.tsx    # Layout, idioma e metadados
+└── page.tsx      # Conteúdo da página principal
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Contato
 
-## Learn More
+**Lucas Wallace Silva**  
+Desenvolvedor Front-end | React | Next.js | TypeScript  
+Suzano, São Paulo, Brasil
 
-To learn more about Next.js, take a look at the following resources:
+- [LinkedIn](https://www.linkedin.com/in/lucaswallacesilva)
+- [GitHub](https://github.com/lukswall)
+- E-mail: [lucas.wallace99@gmail.com](mailto:lucas.wallace99@gmail.com)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Desenvolvido por [Lucas Wallace](https://github.com/lukswall).
